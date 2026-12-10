@@ -28,6 +28,22 @@ Before opening a pull request or submitting the project, run:
 npm run check
 ```
 
+## Scripts
+
+- `npm run dev` — starts the Vite development server with Hot Module Replacement.
+- `npm run typecheck` — runs TypeScript type checking without emitting files.
+- `npm run lint:eslint` — runs ESLint and fails on any warning.
+- `npm run lint:eslint:fix` — runs ESLint and applies safe automatic fixes.
+- `npm run lint:styles` — runs Stylelint on CSS files and CSS in TypeScript sources.
+- `npm run lint:styles:fix` — runs Stylelint and applies automatic CSS fixes where available.
+- `npm run lint` — runs ESLint, then Stylelint.
+- `npm run build` — type-checks the project and creates a Vite production build in `dist/`.
+- `npm run audit` — reports dependency vulnerabilities with severity `high` or `critical`.
+- `npm run check` — runs type checking, both linters, and the production build; the local quality gate.
+- `npm run preview` — serves the existing production build locally.
+
+[All npm commands](docs/commands/README.md)
+
 ## Project conventions
 
 - Application code lives in `src/`.
