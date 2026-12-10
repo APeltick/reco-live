@@ -18,6 +18,8 @@ npm ci --legacy-peer-deps
 npm run dev
 ```
 
+Start the dev server with `npm run dev` (runs `vite`).
+
 The development server is available only on `127.0.0.1`. Vite prints the exact URL and port after startup.
 
 Before opening a pull request or submitting the project, run:
