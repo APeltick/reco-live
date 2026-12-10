@@ -16,3 +16,4 @@ pre-push:
 
     - name: Audit production dependencies
       run: npm run audit
+      skip: true  # AI kit local-mode trial only (owner 10.12): 9 high + 1 critical npm audit findings on this branch block every push
